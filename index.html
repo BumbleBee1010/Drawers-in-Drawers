@@ -1,120 +1,138 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Drawers in Drawers</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Drawers in Drawers</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <header>
+    <h1>Drawers in Drawers</h1>
+    <p>An exploration through drawers about my projects</p>
+  </header>
 
-    <header>
-        <h1>Drawers in Drawers</h1>
-        <p>An exploration through drawers about my projects</p>
-    </header>
+  <aside>
+    <div>
+      <h2>Desks</h2>
+      <nav>
+        <a href="index.html">Desk 1</a>
+        <a href="index2.html">Desk 2</a>
+      </nav>
+    </div>
+    <button id="toggle-all">Open All</button>
+  </aside>
 
-    <aside>
-        <div>
-        <h2>Desks</h2>
-            <nav>
-                <a href="index.html">Desk 1</a>
-                <a href="index2.html">Desk 2</a>
-            </nav>
-        </div>
-        <button id="toggle-all">Open All</button>
-    </aside>
+  <main>
+    <section>
+      <div class="notebook">
+        <h2>Welcome!</h2>
+        <p>Open drawers for some awesome discoveries...</p>
+      </div>
+    </section>
 
-    <main>
-        <section>
-            <div class="notebook">
-                <h2>Welcome!</h2>
-                <p>Open drawers for some awesome discoveries...</p>
-            </div>
-        </section>
+    <div class="drawer" id="top-drawer">
+      <article>
+        <h2>Projects</h2>
+        <p>Lots of cool stuff!</p>
+        <ul>
+          <li>PCB designs in EasyEDA</li>
+          <li>Lots of CAD in Fusion</li>
+          <li>Websites and Bots</li>
+        </ul>
+      </article>
 
-        <div class="drawer" id="top-drawer">
-            <article>
-                <h2>Projects</h2>
-                <p>Lots of cool stuff!</p>
-                <ul>
-                    <li>PCB designs in EasyEDA</li>
-                    <li>Lots of CAD in Fusion</li>
-                    <li>Websites and Bots</li>
-                </ul>
-            </article>
-        </div>
+      <div class="sub-drawer" id="top-sub-left">
+        <article>
+          <p>What do we have here? Drawers in Drawers!?</p>
+        </article>
+      </div>
+    </div>
 
-        <div class="drawer" id="top-right-drawer">
-            <article>
-                <h2>Hack Club Programs</h2>
-                <p>All Programs I've done!</p>
-                <ul>
-                    <li>Half Life</li>
-                    <li>Advent</li>
-                </ul>
-            </article>
-        </div>
+    <div class="drawer" id="top-right-drawer">
+      <article>
+        <h2>Hack Club Programs</h2>
+        <p>All Programs I've done!</p>
+        <ul>
+          <li>Half Life</li>
+          <li>Advent</li>
+        </ul>
+      </article>
+    </div>
 
-        <div class="drawer" id="left-drawer">
-            <figure>
-                <img src="us.png" alt="@Airship Avatar">
-                <figcaption>Drawing of @Airship slack bot 🙂 Hosted on Nest in slack channel Pilot-Bot</figcaption>
-            </figure>
-        </div>
+    <div class="drawer" id="left-drawer">
+      <figure>
+        <img src="us.png" alt="@Airship Avatar">
+        <figcaption>Drawing of @Airship slack bot 🙂 Hosted on Nest in slack channel Pilot-Bot</figcaption>
+      </figure>
+    </div>
 
-        <div class="drawer" id="bottom-left-drawer">
-            <article>
-                <h2>HTML and CSS</h2>
-                <p>How are you looking at this website?</p>
-                <p>This was all written in HTML and CSS</p>
-            </article>
-        </div>
-        <div class="drawer" id="bottom-drawer">
-            <article>
-                <h2>Me</h2>
-                <p>I am jw, I like designing and making electronics, I have lots of Github repos for my projects within Hack Club programs.</p>
-                <a href="https://github.com/BumbleBee1010">My GitHub</a>
-            </article>
-        </div>
-        <div class="drawer" id="right-drawer">
-            <article>
-                <h2>Projects</h2>
-                <p>All my projects, chronologically (mostly)</p>
-                <ul>
-                    <li>Counter PCB</li>
-                    <li>Piston Fidget</li>
-                    <li>SynthBoard</li>
-                    <li>GameStation</li>
-                    <li>PowerGen</li>
-                    <li>Pilot-Bot</li>
-                    <li>Drawers in Drawers</li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                </ul>
-            </article>
-        </div>
-    </main>
+    <div class="drawer" id="bottom-left-drawer">
+      <article>
+        <h2>HTML and CSS</h2>
+        <p>How are you looking at this website?</p>
+        <p>This was all written in HTML and CSS</p>
+      </article>
+    </div>
 
-    <footer>
-        <p>This is desk 1, works best in desktop mode. Made by jw.</p>
-    </footer>
+    <div class="drawer" id="bottom-drawer">
+      <article>
+        <h2>Me</h2>
+        <p>I am jw, I like designing and making electronics, I have lots of Github repos for my projects within Hack Club programs.</p>
+        <a href="https://github.com">My GitHub</a>
+      </article>
+    </div>
 
-    <script>
+    <div class="drawer" id="right-drawer">
+      <article>
+        <h2>Projects</h2>
+        <p>All my projects, chronologically (mostly)</p>
+        <ul>
+          <li>Counter PCB</li>
+          <li>Piston Fidget</li>
+          <li>SynthBoard</li>
+          <li>GameStation</li>
+          <li>PowerGen</li>
+          <li>Pilot-Bot</li>
+          <li>Drawers in Drawers</li>
+          <li></li>
+          <li></li>
+          <li></li>
+          <li></li>
+          <li></li>
+          <li></li>
+          <li></li>
+          <li></li>
+        </ul>
+      </article>
+
+      <div class="sub-drawer" id="right-sub-top">
+        <article>
+          <h3>Preferences</h3>
+          <p>Hardware projects are better than software ones. ;)</p>
+        </article>
+      </div>
+
+      <div class="sub-drawer" id="right-sub-bottom">
+        <article>
+            <h3>PowerGen project</h3>
+            <img src="powergen.png" alt="PowerGen CAD model">
+        </article>
+    </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>This is desk 1, works best in desktop mode. Made by jw.</p>
+  </footer>
+
+  <script>
     const btn = document.getElementById('toggle-all');
     const desk = document.querySelector('main');
-
     btn.addEventListener('click', () => {
-        desk.classList.toggle('open-all');
-        btn.textContent = desk.classList.contains('open-all') ? 'Close All' : 'Open All';
+      desk.classList.toggle('open-all');
+      btn.textContent = desk.classList.contains('open-all') ? 'Close All' : 'Open All';
     });
-</script>
-
-
+  </script>
 </body>
 </html>
