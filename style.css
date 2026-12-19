@@ -181,11 +181,141 @@ figcaption {
     top: 25px;
     left: -16px;
     width: 250px;
-    height: 210px;
+    height: 190px;
     padding-left: 16px;
     padding-right: 18px;
 }
 
 #left-drawer:hover {
     transform: translateX(-215px);
+}
+
+#top-right-drawer {
+    top: -16px;
+    left: 410px;
+    width: 260px;
+    height: 185px;
+    padding-top: 16px;
+}
+
+#top-right-drawer:hover {
+    transform: translateY(-120px);
+}
+
+#bottom-left-drawer {
+    top: 230px;
+    left: -16px;
+    width: 250px;
+    height: 155px;
+    padding-left: 16px;
+    padding-right: 18px;
+}
+
+#bottom-left-drawer:hover {
+    transform: translateX(-215px);
+}
+
+
+#bottom-drawer {
+    bottom: -16px;
+    left: 75px;
+    width: 600px;
+    height: 130px;
+    padding-bottom: 16px;
+}
+
+#bottom-drawer:hover {
+    transform: translateY(110px);
+}
+
+#right-drawer {
+    top: 25px;
+    right: -16px;
+    width: 250px;
+    height: 350px;
+    padding-right: 16px;
+    padding-left: 18px;
+}
+
+#right-drawer:hover {
+    transform: translateX(215px);
+}
+
+@media (max-width: 1000px) {
+    aside {
+        display: none;
+    }
+}
+
+@media (max-width: 1000px) {
+    aside {
+        display: none;
+    }
+
+    body {
+        padding-left: 20px; 
+    }
+}
+
+aside {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 150px;
+    height: 100vh;
+    background: #3a2613;
+    color: #eedbb8;
+    border-right: 4px solid #eedbb8;
+    padding: 24px 14px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+#toggle-all {
+    background-color: #daa85a;
+    color: #362307;
+    border: 2px solid #eedbb8;
+    border-radius: 4px;
+    padding: 8px 10px;
+    font-family: 'Work Sans', sans-serif;
+    font-weight: bold;
+    font-size: 0.85rem;
+    cursor: pointer;
+    width: 100%;
+}
+
+#toggle-all:hover {
+    background-color: #eedbb8;
+}
+
+#top-drawer:hover,
+main.open-all #top-drawer {
+    transform: translateY(-120px);
+}
+
+#top-right-drawer:hover,
+main.open-all #top-right-drawer {
+    transform: translateY(-120px);
+}
+
+#left-drawer:hover,
+main.open-all #left-drawer {
+    transform: translateX(-215px);
+}
+
+#bottom-left-drawer:hover,
+main.open-all #bottom-left-drawer {
+    transform: translateX(-215px);
+}
+
+#bottom-drawer:hover,
+main.open-all #bottom-drawer {
+    transform: translateY(110px);
+}
+
+#right-drawer:hover,
+main.open-all #right-drawer {
+    transform: translateX(215px);
 }
